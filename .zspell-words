@@ -53,7 +53,6 @@ rivendell
 rpn
 rss
 setuptools
-shouldn
 sqlite
 startlistening
 stdout
@@ -77,7 +76,6 @@ unix
 url
 urllib
 urlopen
-ve
 veltzer
 virtualenv
 webserver
@@ -87,3 +85,7 @@ yaml
 yapsy
 zsi
 zurich
+deps
+gmail
+pre
+submodules

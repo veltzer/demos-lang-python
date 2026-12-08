@@ -84,7 +84,8 @@ src_dirs = ["src", "make_based", "misc/two_versions_same_lib"]
 src_files = ["README.md"]
 
 [processor.checker.zspell]
-src_dirs = ["src"]
+src_dirs = ["src", "make_based", "misc/two_versions_same_lib"]
+src_files = ["README.md"]
 
 [processor.checker.ishellcheck]
 src_dirs = ["scripts", "src", "misc"]
